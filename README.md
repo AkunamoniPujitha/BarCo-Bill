@@ -1,4 +1,4 @@
-
+  
 
 ### **📌 BarCo-Bill**
 A barcode scanner application built with **React.js** and **Vite**, designed for seamless barcode reading and integration.
